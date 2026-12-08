@@ -1,0 +1,493 @@
+{
+  "schema": "kept/v1",
+  "verb": "status",
+  "kept": "dev",
+  "at": "2026-12-06T01:26:54.182804Z",
+  "exit": 0,
+  "artifacts": [
+    {
+      "id": "ambiguous:twice",
+      "type": "ambiguous",
+      "standing": {
+        "state": "unratified",
+        "reason": "unbinding",
+        "attention": false
+      }
+    },
+    {
+      "id": "bare:claims",
+      "type": "bare",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:f4ebb0ac135951cae4c57488e839a1b4ecfde5a561b9baf1c3e190cc4ad0d3f2",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:bom",
+      "type": "item",
+      "statement": "Kaél",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:4cebb8690b477d4c88ae58864b47a785657eff8b19bbf4f9cab52acb7a9e7468",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:crlf",
+      "type": "item",
+      "statement": "tests pass",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:4ee11b6218d3ece68518d5648582a289bb9d4c39de3e2aadfd9318e9b830925d",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:deep",
+      "type": "item",
+      "statement": "in a subdirectory",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:01ca035ea2d5a9b4819358e63944a3e79b5715e34b602dfe3aa77a10ec50d46c",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:empty-vs-absent",
+      "type": "item",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:855c7d71572128df275ac4dab36629a6a97c1f88b470f32468dbb365a145c1e1",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:escaped-cr",
+      "type": "item",
+      "statement": "one\r\ntwo\rthree",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:b4b98e4508511edce2206bb9058f4f4dce35d1163efccd0e63e8d6f0552cfae2",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:fields-not-a-map",
+      "type": "item",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:ecea76328ad24a913f9ba3f4f3a2448bb374a139b58ed4eb4be348897f6ac086",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:folded",
+      "type": "item",
+      "statement": "tests pass",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:f2661ef4cfd4fcd051bfad336bad613198d0b246ddaaed1f86c46576a2294e67",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:literal",
+      "type": "item",
+      "statement": "line one\nline two\n",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:61c62220e3eb785f61cf98b18406beca90078482e25fbc28a3e0c56a58cb8b3a",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:nfc",
+      "type": "item",
+      "statement": "Kaél",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:4cebb8690b477d4c88ae58864b47a785657eff8b19bbf4f9cab52acb7a9e7468",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:no-fields",
+      "type": "item",
+      "title": "Nothing under fields",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:e81423439ca0c613d16f5598690ff916e2c6729b46623d602b9df4d12b804d44",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:plain",
+      "type": "item",
+      "title": "An item",
+      "statement": "tests pass",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:564dd338d439b27ac29d215b9e0655b373ba12b478f0b73476a6184b29b1bb8c",
+        "norm": 1
+      }
+    },
+    {
+      "id": "item:qualified-id",
+      "type": "item",
+      "statement": "qualified",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:4d2e43514e0f658a86e4060ee61afbb650a1f6f400aa8100b5797f31ff667308",
+        "norm": 1
+      }
+    },
+    {
+      "id": "noschema:y",
+      "type": "noschema",
+      "statement": "no schema",
+      "standing": {
+        "state": "unratified",
+        "reason": "unbinding",
+        "attention": false
+      }
+    },
+    {
+      "id": "prose:code",
+      "type": "prose",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:873230f85f6a6f16a7421f9336e7351d3503c8d2cb8563b30f1222fd68952d5d",
+        "norm": 1
+      }
+    },
+    {
+      "id": "prose:empty-body",
+      "type": "prose",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:9d48f351e75ba73870091cd03e15bcb7a4b592cf38e01c1a2021a976137b0cc9",
+        "norm": 1
+      }
+    },
+    {
+      "id": "reordered:plain",
+      "type": "reordered",
+      "title": "An item",
+      "statement": "tests pass",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:564dd338d439b27ac29d215b9e0655b373ba12b478f0b73476a6184b29b1bb8c",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:date",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:111cb91e08e9fd028347ec50b8b5d815d3d7035f76d1afde94a586f8fac42ccf",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:datetime",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:516d51eaf3ba8615262713bfd9144517c7d589c006b5a6d07133707449a52e69",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:exp",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:7a0f0939e49c127980ff489b122e3475e75d15768543e6031e1ec6994207039a",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:float",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:5477b1f38ab0a686c32d57476bfa463c2acc62d2a1684795ab976d8aa2c43056",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:inf",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:8e42bdc586fe87067cef2c49953705d42e3d64a6bd39e7c3b4bf55a0639f3555",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:leading-zero",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:49e2b92f1a56f02495a7019fa65b8c71462f37277538c1c1396a393f4e176cd2",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:negative",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:6450a46ddf37e2cf991ec6eb7611cf2c708a8af05f6ad2d6c17f8396e7c8756a",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:octal",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:304837540a83491c69b877c263b14ac3022fc6c9e123a1fb0aad1598ad80665a",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:on",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:1753cfcb42c69a8c13db76ed3247707cfb30c233567f77f15dc1d19137877c42",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:quoted-int",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:1ac161ee03e0ae300bca59813a0377220573c8004730f2b29ed26c81ebd30144",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:tilde",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:349a5ea8fa5a6bd86e67ed4ab942d2667dbdac5e6618b7dcb8c8d36a4dbdb049",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:underscore",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:e7a22c5132d2ef6cd860dade4712f6cf8d870d1448b4beed60957f5321525968",
+        "norm": 1
+      }
+    },
+    {
+      "id": "scalar:yes",
+      "type": "scalar",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:6d45f08fc60c4e785a48627286ee763d83f8035a4681fa5da281d47d4745bc46",
+        "norm": 1
+      }
+    },
+    {
+      "id": "sectioned:empty-notes",
+      "type": "sectioned",
+      "statement": "what was decided",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:b9703dc900f5f230aecff6fff9f993f442139deb73e6dc27528a3f7b4362e17e",
+        "norm": 1
+      }
+    },
+    {
+      "id": "sectioned:full",
+      "type": "sectioned",
+      "statement": "what was decided",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:70f70dc16f9a4690aab36296e79950d61784b1c9e129eee65b3af21ed1dc251d",
+        "norm": 1
+      }
+    },
+    {
+      "id": "sectioned:missing-notes",
+      "type": "sectioned",
+      "statement": "what was decided",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:dff74f3f34b01ec54e613aa245b3089e7c3ea0ce1eae2808f30b6f031bcf0528",
+        "norm": 1
+      }
+    },
+    {
+      "id": "sectioned:punctuated",
+      "type": "sectioned",
+      "standing": {
+        "state": "unratified",
+        "reason": "never",
+        "attention": true,
+        "hash": "sha256:d3f615555fe47f8fc1d6b9d534decbe0afe0acef4df629d03a38687c2f7135f8",
+        "norm": 1
+      }
+    },
+    {
+      "id": "unbound:x",
+      "type": "unbound",
+      "standing": {
+        "state": "unratified",
+        "reason": "unbinding",
+        "attention": false
+      }
+    },
+    {
+      "id": "undeclared:u",
+      "type": "undeclared",
+      "standing": {
+        "state": "unratified",
+        "reason": "unbinding",
+        "attention": false
+      }
+    }
+  ],
+  "summary": {
+    "unevaluated": 37
+  },
+  "problems": [
+    {
+      "kind": "ambiguous-section",
+      "path": "ambiguous/twice.md",
+      "id": "ambiguous:twice",
+      "detail": "\"Decision\" on line 1 and \"decision!\" on line 5 both name the section \"decision\", and nothing picks one: body.decision cannot bind until one of them is renamed"
+    },
+    {
+      "kind": "field-violation",
+      "path": "item/fields-not-a-map.md",
+      "id": "item:fields-not-a-map",
+      "detail": "fields is not a map, so nothing under it could be read"
+    },
+    {
+      "kind": "misplaced-field",
+      "path": "item/no-fields.md",
+      "id": "item:no-fields",
+      "detail": "statement: the item schema declares this field and it is written at the top level, where only the envelope's own keys live — so nothing reads it and this artifact hashes as though it had no statement. Nest it under fields:"
+    },
+    {
+      "kind": "no-frontmatter",
+      "path": "item/not-an-entry.md",
+      "detail": "no frontmatter block, so this is a file in a type directory and not an artifact"
+    },
+    {
+      "kind": "no-schema",
+      "path": "noschema",
+      "detail": "no _schema/noschema.yaml, so nothing checks what a noschema must say"
+    },
+    {
+      "kind": "no-id",
+      "path": "scalar/true.md",
+      "detail": "id is true, which names nothing"
+    },
+    {
+      "kind": "missing-section",
+      "path": "sectioned/empty-notes.md",
+      "id": "sectioned:empty-notes",
+      "detail": "the sectioned schema reads the body as sections and there is no heading for \"context\"; the field is absent rather than empty"
+    },
+    {
+      "kind": "missing-section",
+      "path": "sectioned/missing-notes.md",
+      "id": "sectioned:missing-notes",
+      "detail": "the sectioned schema reads the body as sections and there is no heading for \"context\"; the field is absent rather than empty"
+    },
+    {
+      "kind": "missing-section",
+      "path": "sectioned/missing-notes.md",
+      "id": "sectioned:missing-notes",
+      "detail": "the sectioned schema reads the body as sections and there is no heading for \"notes\"; the field is absent rather than empty"
+    },
+    {
+      "kind": "missing-section",
+      "path": "sectioned/punctuated.md",
+      "id": "sectioned:punctuated",
+      "detail": "the sectioned schema reads the body as sections and there is no heading for \"context\"; the field is absent rather than empty"
+    },
+    {
+      "kind": "missing-section",
+      "path": "undeclared/u.md",
+      "id": "undeclared:u",
+      "detail": "the undeclared schema reads the body as sections and there is no heading for \"decision\"; the field is absent rather than empty"
+    }
+  ]
+}

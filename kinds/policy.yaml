@@ -1,0 +1,36 @@
+type: policy
+label: Policy
+description: A rule checked at the moment of acting - before a commit, a merge, a release - rather than on a cadence.
+icon: "⚖️"
+
+# A policy binds on what it requires, where it applies, and what breaking it
+# does: change any of them and whoever approved the old wording has not agreed
+# to the new one. The body says why, and editing it moves nothing.
+#
+# `on_fail` binds because a policy that refuses and a policy that warns are
+# different commitments wearing one statement. See kept decision 0047.
+#
+# kept's policy also bound `gather` and `hold_when`, a predicate its engine
+# evaluated. Nothing evaluates one here, so a policy binds by being read. See
+# docs/provenance.md.
+hash: [statement, applies_to, on_fail]
+
+fields:
+  statement:
+    type: string
+    required: true
+    description: "The rule. What must hold for the act to be allowed."
+  applies_to:
+    type: string
+    required: true
+    description: "Which act this is checked before: commit, merge, release, publish."
+  on_fail:
+    type: enum
+    values: [refuse, warn]
+    default: refuse
+    description: "Whether breaking it stops the act or is only recorded."
+
+body: why
+
+links:
+  allowed_relations: [serves, cites, supersedes, realizes]

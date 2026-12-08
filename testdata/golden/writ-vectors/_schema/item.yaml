@@ -1,0 +1,4 @@
+type: item
+hash: [statement, count, ratio, flag, nothing, tags, nested, keyed, missing, body]
+fields:
+  statement: { type: string }

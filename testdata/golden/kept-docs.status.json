@@ -1,0 +1,1335 @@
+{
+  "source": "kept status --all --json, from kept built and run at 29d819c over a clone with refs/kept/ledger. Entries only the ledger names (no file in the corpus) are left out; granted_hash is the hash kept's ledger recorded when the entry was ratified.",
+  "artifacts": [
+    {
+      "id": "decision:0001-standing-and-truth-live-in-the-ledger",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:840884d5e04e08ad8e95a29cd340b66fa118c5086822d4dcd5e71bb0aaa60633",
+        "norm": 1,
+        "granted_hash": "sha256:840884d5e04e08ad8e95a29cd340b66fa118c5086822d4dcd5e71bb0aaa60633"
+      }
+    },
+    {
+      "id": "decision:0002-artifacts-are-wiki-entities",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:a7e21bb38ec65cf78e65564746ae11f8d1c227c4eef2fcaa3e4f3d392032bb36",
+        "norm": 1,
+        "granted_hash": "sha256:a7e21bb38ec65cf78e65564746ae11f8d1c227c4eef2fcaa3e4f3d392032bb36"
+      }
+    },
+    {
+      "id": "decision:0003-schema-declares-what-binds",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:43fd9c99b6cb059883ff5acc9d375b88521fb24a6df3107a0c488a220a51bfbe",
+        "norm": 1,
+        "granted_hash": "sha256:43fd9c99b6cb059883ff5acc9d375b88521fb24a6df3107a0c488a220a51bfbe"
+      }
+    },
+    {
+      "id": "decision:0004-gatherers-return-observations",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:518288aac7648c04e23f0bdb4aa2363aaa63649cf5bcfe4e4b62febab5fad8b6",
+        "norm": 1,
+        "granted_hash": "sha256:518288aac7648c04e23f0bdb4aa2363aaa63649cf5bcfe4e4b62febab5fad8b6"
+      }
+    },
+    {
+      "id": "decision:0005-gatherers-are-a-named-map",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:28e4068a27ddc0dc669348868a93d0a87bd8835dcd5f549a56a2e487934f89a9",
+        "norm": 1,
+        "granted_hash": "sha256:28e4068a27ddc0dc669348868a93d0a87bd8835dcd5f549a56a2e487934f89a9"
+      }
+    },
+    {
+      "id": "decision:0006-no-probe-assess-the-thread",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:ffd61233fbcf59132799082aab57a25075aea60590190ec3e1f74ecccd5e647e",
+        "norm": 1,
+        "granted_hash": "sha256:ffd61233fbcf59132799082aab57a25075aea60590190ec3e1f74ecccd5e647e"
+      }
+    },
+    {
+      "id": "decision:0007-canon-is-ratified",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:db1636863ded01cdedb9c34e28b3760ea671a593304488dc5c0c36979fd0f765",
+        "norm": 1,
+        "granted_hash": "sha256:db1636863ded01cdedb9c34e28b3760ea671a593304488dc5c0c36979fd0f765"
+      }
+    },
+    {
+      "id": "decision:0008-work-is-not-an-entity",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:14f068ec1b2c1a2c86adb3b71a0a852cf559dbbcb9e91ccc4bf646a3c0de9fa1",
+        "norm": 1,
+        "granted_hash": "sha256:14f068ec1b2c1a2c86adb3b71a0a852cf559dbbcb9e91ccc4bf646a3c0de9fa1"
+      }
+    },
+    {
+      "id": "decision:0009-repairs-are-not-enumerated",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:9577afbaca6776f73072a94503fdebf0aed351ff3135edbae361f68e6fcaf301",
+        "norm": 1,
+        "granted_hash": "sha256:9577afbaca6776f73072a94503fdebf0aed351ff3135edbae361f68e6fcaf301"
+      }
+    },
+    {
+      "id": "decision:0010-frontmatter-binds-body-informs",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:339a418e8dccc13b636cb0913c71c34069225e5d2c898aff5fed63bdac5b4254",
+        "norm": 1,
+        "granted_hash": "sha256:339a418e8dccc13b636cb0913c71c34069225e5d2c898aff5fed63bdac5b4254"
+      }
+    },
+    {
+      "id": "decision:0011-tracked-formats-must-merge",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:c54e95e99a47e18207b58386d60c1b0315cf418a016faf1ea34fb087f068d48f",
+        "norm": 1,
+        "granted_hash": "sha256:c54e95e99a47e18207b58386d60c1b0315cf418a016faf1ea34fb087f068d48f"
+      }
+    },
+    {
+      "id": "decision:0012-a-run-id-is-opaque",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:a46ff307512e8c2bf71781d72be1f3300d674e2f6e0dc3f0cb9d718420c34ce3",
+        "norm": 1,
+        "granted_hash": "sha256:a46ff307512e8c2bf71781d72be1f3300d674e2f6e0dc3f0cb9d718420c34ce3"
+      }
+    },
+    {
+      "id": "decision:0013-the-gate-makes-concurrency-safe",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:9b5228a882042de7648b6b6f40154cfae3d2cf6ee8ff75e6631ac8f7bd7c3615",
+        "norm": 1,
+        "granted_hash": "sha256:9b5228a882042de7648b6b6f40154cfae3d2cf6ee8ff75e6631ac8f7bd7c3615"
+      }
+    },
+    {
+      "id": "decision:0014-an-observation-names-its-world",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:18a7769fb6658a33cfc31bbf7593321683d6cedc9734a0e937e9dc67d53db0fd",
+        "norm": 1,
+        "granted_hash": "sha256:18a7769fb6658a33cfc31bbf7593321683d6cedc9734a0e937e9dc67d53db0fd"
+      }
+    },
+    {
+      "id": "decision:0015-landing-is-a-merge-queue",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:1788cbc13a997e576d826a16cb8e61a35f31784445306d2e032ca61263d49c85",
+        "norm": 1,
+        "granted_hash": "sha256:1788cbc13a997e576d826a16cb8e61a35f31784445306d2e032ca61263d49c85"
+      }
+    },
+    {
+      "id": "decision:0016-the-ledger-lives-on-its-own-ref",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:ee786c323e2cbfd024a5589273ac273eab1c6fdf65b3fb5372327e4e0a30f087",
+        "norm": 1,
+        "granted_hash": "sha256:ee786c323e2cbfd024a5589273ac273eab1c6fdf65b3fb5372327e4e0a30f087"
+      }
+    },
+    {
+      "id": "decision:0017-the-box-is-not-the-jail",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:93b4a60e5274ef2f156894038ef8fabd4c29045afd3dc4cef65b87e8526a6bad",
+        "norm": 1,
+        "granted_hash": "sha256:93b4a60e5274ef2f156894038ef8fabd4c29045afd3dc4cef65b87e8526a6bad"
+      }
+    },
+    {
+      "id": "decision:0018-what-survives-a-crash",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:7d365305c8f46a4b6f6a8db158484ed06b1c096bda127207b6c99e7a5a840e51",
+        "norm": 1,
+        "granted_hash": "sha256:7d365305c8f46a4b6f6a8db158484ed06b1c096bda127207b6c99e7a5a840e51"
+      }
+    },
+    {
+      "id": "decision:0019-a-refusal-is-a-disposition",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:43a7289c9afb3eefd58bd509e2fd04848031d04d4aa77ce7c0bcc24ca2f70b32",
+        "norm": 1,
+        "granted_hash": "sha256:43a7289c9afb3eefd58bd509e2fd04848031d04d4aa77ce7c0bcc24ca2f70b32"
+      }
+    },
+    {
+      "id": "decision:0020-durable-when-irreproducible",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:9d8d93f61fd0cfb6fbb3e9b007e86ce8d0aeb83bf944ceaef6131adeedc19474",
+        "norm": 1,
+        "granted_hash": "sha256:9d8d93f61fd0cfb6fbb3e9b007e86ce8d0aeb83bf944ceaef6131adeedc19474"
+      }
+    },
+    {
+      "id": "decision:0021-identity-is-authored-absence-is-not-an-act",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:2be6383b036cf437b3f8eb52feb1a9caf2f2851d4aab470faab84bc24a234e77",
+        "norm": 1,
+        "granted_hash": "sha256:2be6383b036cf437b3f8eb52feb1a9caf2f2851d4aab470faab84bc24a234e77"
+      }
+    },
+    {
+      "id": "decision:0022-canonical-content",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:067d79cd45f14b18574120c9282ee7a42ca6eff37dd9e24d3f7681ac8807fd99",
+        "norm": 1,
+        "granted_hash": "sha256:067d79cd45f14b18574120c9282ee7a42ca6eff37dd9e24d3f7681ac8807fd99"
+      }
+    },
+    {
+      "id": "decision:0023-what-may-be-captured",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:cbfb616217c94b8c96bd51a7b5d391a50b0a9bb63c72c51ca04b7ca09ec71b07",
+        "norm": 1,
+        "granted_hash": "sha256:cbfb616217c94b8c96bd51a7b5d391a50b0a9bb63c72c51ca04b7ca09ec71b07"
+      }
+    },
+    {
+      "id": "decision:0024-signing-is-designed-and-deferred",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:e839831df0af7256d795bb47b6f88706a7c904988a86a96390c81ee5b6aaf2ca",
+        "norm": 1,
+        "granted_hash": "sha256:e839831df0af7256d795bb47b6f88706a7c904988a86a96390c81ee5b6aaf2ca"
+      }
+    },
+    {
+      "id": "decision:0025-no-scheduler-cadence-is-change-driven",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:d635b01cd6b24e5caac52e6d22f91cd2bbbc10e3460a1b8f040f13a474ea7a80",
+        "norm": 1,
+        "granted_hash": "sha256:d635b01cd6b24e5caac52e6d22f91cd2bbbc10e3460a1b8f040f13a474ea7a80"
+      }
+    },
+    {
+      "id": "decision:0026-nothing-external-is-unbounded",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:ed9e102eab8c11bddbc558bee1fd37e43da75cf7138398bf9dc530570d68385c",
+        "norm": 1,
+        "granted_hash": "sha256:ed9e102eab8c11bddbc558bee1fd37e43da75cf7138398bf9dc530570d68385c"
+      }
+    },
+    {
+      "id": "decision:0027-the-machine-facing-surface",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:ff5c7f05450fa2de7e1076ced64b39d67430fc4261dc773db65f61e267bbdc6b",
+        "norm": 1,
+        "granted_hash": "sha256:ff5c7f05450fa2de7e1076ced64b39d67430fc4261dc773db65f61e267bbdc6b"
+      }
+    },
+    {
+      "id": "decision:0028-the-corpus-is-not-the-repository",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:ecbe6da49e9872cdd0b1998d3582dffbfbab4ce770a20536be3f8645acebe742",
+        "norm": 1,
+        "granted_hash": "sha256:ecbe6da49e9872cdd0b1998d3582dffbfbab4ce770a20536be3f8645acebe742"
+      }
+    },
+    {
+      "id": "decision:0029-dependencies-pass-a-test",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:61bd3fdcd3c9265a73afcd5a3079fd777b7171800f833ed9e831757134af1a2c",
+        "norm": 1,
+        "granted_hash": "sha256:61bd3fdcd3c9265a73afcd5a3079fd777b7171800f833ed9e831757134af1a2c"
+      }
+    },
+    {
+      "id": "decision:0030-a-link-manifest-is-one-file-per-subject",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:3dee6d4adff7992ffc5d84a1a32a13af87f45f84aa7ff44fb7dc884b095c02ec",
+        "norm": 1,
+        "granted_hash": "sha256:3dee6d4adff7992ffc5d84a1a32a13af87f45f84aa7ff44fb7dc884b095c02ec"
+      }
+    },
+    {
+      "id": "decision:0031-the-binding-preimage",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:7ccd2c65a12ed78506a1013e6ab2174ca733b6a2f956ef008bcd0f6d8774c952",
+        "norm": 1,
+        "granted_hash": "sha256:7ccd2c65a12ed78506a1013e6ab2174ca733b6a2f956ef008bcd0f6d8774c952"
+      }
+    },
+    {
+      "id": "decision:0032-standing-is-a-fold-over-acts",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:617d168b96080a6d61d7692ee8ed37ea62df84b0d42fe7cfe4765918f528f361",
+        "norm": 1,
+        "granted_hash": "sha256:617d168b96080a6d61d7692ee8ed37ea62df84b0d42fe7cfe4765918f528f361"
+      }
+    },
+    {
+      "id": "decision:0033-due-is-a-digest-over-the-scope",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:063e659be3b9e9152c1cddb51317bc1e3ee468160f48e0f05331e6fbccbd7664",
+        "norm": 1,
+        "granted_hash": "sha256:063e659be3b9e9152c1cddb51317bc1e3ee468160f48e0f05331e6fbccbd7664"
+      }
+    },
+    {
+      "id": "decision:0034-the-observation-record",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:7509d3f02fd864c1b26dd99fd4e27c6f3718ac96a59ae24a9d689386ce71e017",
+        "norm": 1,
+        "granted_hash": "sha256:7509d3f02fd864c1b26dd99fd4e27c6f3718ac96a59ae24a9d689386ce71e017"
+      }
+    },
+    {
+      "id": "decision:0035-a-verdict-names-its-world-in-the-record",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:c6a3326c7cf95f0a53a35dacb0e848b256eac3f7c530aed6368a91f3ae624e82",
+        "norm": 1,
+        "granted_hash": "sha256:c6a3326c7cf95f0a53a35dacb0e848b256eac3f7c530aed6368a91f3ae624e82"
+      }
+    },
+    {
+      "id": "decision:0036-the-predicate-language",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:1635146329178d4d98d2771ce9f69467bbfc57ae8a4b3898c7fea8608aa88300",
+        "norm": 1,
+        "granted_hash": "sha256:1635146329178d4d98d2771ce9f69467bbfc57ae8a4b3898c7fea8608aa88300"
+      }
+    },
+    {
+      "id": "decision:0037-a-conflict-is-discovered-by-exhausted-repair",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:55c984137370a84eacf5916726fec4aa2d6554101d8b35c4dbac33c72983767f",
+        "norm": 1,
+        "granted_hash": "sha256:55c984137370a84eacf5916726fec4aa2d6554101d8b35c4dbac33c72983767f"
+      }
+    },
+    {
+      "id": "decision:0038-a-run-line-is-argv-and-there-is-no-shell",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:4da21ed80757790f544687f9cb4dc8584262db49e5437fc1a2a3c3cd47243514",
+        "norm": 1,
+        "granted_hash": "sha256:4da21ed80757790f544687f9cb4dc8584262db49e5437fc1a2a3c3cd47243514"
+      }
+    },
+    {
+      "id": "decision:0039-the-ledger-records-acts",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:82c775208c521482029f24a2121fcf4d06ed1b788a13caf5144a532feac503a6",
+        "norm": 1,
+        "granted_hash": "sha256:82c775208c521482029f24a2121fcf4d06ed1b788a13caf5144a532feac503a6"
+      }
+    },
+    {
+      "id": "decision:0040-a-sectioned-body-and-its-names",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:d5080c20cce54912e4fb5f796f165ada5fcf2ac4bef0dce9e830444ae8af44e4",
+        "norm": 1,
+        "granted_hash": "sha256:d5080c20cce54912e4fb5f796f165ada5fcf2ac4bef0dce9e830444ae8af44e4"
+      }
+    },
+    {
+      "id": "decision:0041-a-decision-is-a-kind",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:9739e28e0d1330f32be8d0a9a9fc51122abde347c8c870ed03f150e83925692a",
+        "norm": 1,
+        "granted_hash": "sha256:9739e28e0d1330f32be8d0a9a9fc51122abde347c8c870ed03f150e83925692a"
+      }
+    },
+    {
+      "id": "decision:0042-doctor-adopts-a-corpus",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:63377207cb07af1afef3bda306751bd746a9628f4855c5a7555388c784e01c04",
+        "norm": 1,
+        "granted_hash": "sha256:63377207cb07af1afef3bda306751bd746a9628f4855c5a7555388c784e01c04"
+      }
+    },
+    {
+      "id": "decision:0043-the-catalogue-is-closed-and-a-third-party-is-namespaced",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:125383dc0cc08613c9026fc38aff5fdf7704be785ee5b8130d16c3934b0e3f7e",
+        "norm": 1,
+        "granted_hash": "sha256:125383dc0cc08613c9026fc38aff5fdf7704be785ee5b8130d16c3934b0e3f7e"
+      }
+    },
+    {
+      "id": "decision:0044-v1-has-no-index",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:7ed18a88fca219c0d69d271a4e9113ffcabfa5d36eda9b601647e5af4c3f7813",
+        "norm": 1,
+        "granted_hash": "sha256:7ed18a88fca219c0d69d271a4e9113ffcabfa5d36eda9b601647e5af4c3f7813"
+      }
+    },
+    {
+      "id": "decision:0045-canon-binds-the-instrument-it-is-checked-by",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:f1d69f7ccc9a317ab65c5628fdac5e6e54088c1a1e289c7a018faad0f94ca402",
+        "norm": 1,
+        "granted_hash": "sha256:f1d69f7ccc9a317ab65c5628fdac5e6e54088c1a1e289c7a018faad0f94ca402"
+      }
+    },
+    {
+      "id": "decision:0046-a-reading-is-a-ledger-act-and-the-scope-digest-carries-it",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:663099b0d5cf754c53d725f160f3d0a2783722ef4cb00b4ab3071d8f9877b3a2",
+        "norm": 1,
+        "granted_hash": "sha256:663099b0d5cf754c53d725f160f3d0a2783722ef4cb00b4ab3071d8f9877b3a2"
+      }
+    },
+    {
+      "id": "decision:0047-a-promise-binds-what-a-repair-may-touch",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:bbb776605a02eaba0220d33ef327f9acf7394918c93ea39fd3d8aa55840e14ba",
+        "norm": 1,
+        "granted_hash": "sha256:bbb776605a02eaba0220d33ef327f9acf7394918c93ea39fd3d8aa55840e14ba"
+      }
+    },
+    {
+      "id": "decision:0048-the-operator-is-named-and-never-guessed",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:3538206967b96dcb1b1e98d25d35e1a64a017e916863b4fa66dd54c1047b3aaf",
+        "norm": 1,
+        "granted_hash": "sha256:3538206967b96dcb1b1e98d25d35e1a64a017e916863b4fa66dd54c1047b3aaf"
+      }
+    },
+    {
+      "id": "decision:0049-three-gatherers-parse-rather-than-scan",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:c68e2a90f6fe058e1dafa585008ac193f543be25f3e9d4548847ceda6e1f38f2",
+        "norm": 1,
+        "granted_hash": "sha256:c68e2a90f6fe058e1dafa585008ac193f543be25f3e9d4548847ceda6e1f38f2"
+      }
+    },
+    {
+      "id": "decision:0050-doctor-reports-an-unchecked-instrument",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:545b8b5f061120b8c80aedc0bfea321d1ff2c1cb7ef1e5412f9939ec2b9d270a",
+        "norm": 1,
+        "granted_hash": "sha256:545b8b5f061120b8c80aedc0bfea321d1ff2c1cb7ef1e5412f9939ec2b9d270a"
+      }
+    },
+    {
+      "id": "decision:0051-a-gatherers-name-says-what-it-needs",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:43710d34eefa02a37013d05069703db96be6c62fb8553fa6378d3aa6f1922d55",
+        "norm": 1,
+        "granted_hash": "sha256:43710d34eefa02a37013d05069703db96be6c62fb8553fa6378d3aa6f1922d55"
+      }
+    },
+    {
+      "id": "decision:0052-repair-runtimes-are-closed-adapters-with-native-receipts",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:2a19af804da9bb7a36c6bf6d81e3f1742882b782f0cb242b8c191a90e476be9b",
+        "norm": 1,
+        "granted_hash": "sha256:2a19af804da9bb7a36c6bf6d81e3f1742882b782f0cb242b8c191a90e476be9b"
+      }
+    },
+    {
+      "id": "decision:0053-a-confined-repair-resolves-its-toolchain",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:e4c4c7b94933f8f728f10ff8e1a0e4c9e3453093457eb896c49e011c1f0f5b15",
+        "norm": 1,
+        "granted_hash": "sha256:e4c4c7b94933f8f728f10ff8e1a0e4c9e3453093457eb896c49e011c1f0f5b15"
+      }
+    },
+    {
+      "id": "decision:0054-a-ledger-that-went-backwards-is-a-refusal",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:3f0b17533c454aa10e26508ce98cdb573daf9402e2ae51998dc638b97973afcb",
+        "norm": 1,
+        "granted_hash": "sha256:3f0b17533c454aa10e26508ce98cdb573daf9402e2ae51998dc638b97973afcb"
+      }
+    },
+    {
+      "id": "decision:0055-a-confined-runtime-is-resolved-homed-and-reaches-one-port",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:3202c411743a0108469e34ff974f2a5ca6cbfa1386af7d4d2d10d386e2968a4d",
+        "norm": 1,
+        "granted_hash": "sha256:3202c411743a0108469e34ff974f2a5ca6cbfa1386af7d4d2d10d386e2968a4d"
+      }
+    },
+    {
+      "id": "decision:0056-a-native-runtime-declares-nothing-and-names-its-own-scratch",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:f43921b9c7ec2f5f223627f07fcd84af656c64a271af4466fed9ef90a5341227",
+        "norm": 1,
+        "granted_hash": "sha256:f43921b9c7ec2f5f223627f07fcd84af656c64a271af4466fed9ef90a5341227"
+      }
+    },
+    {
+      "id": "decision:0057-the-credential-is-brokered-and-the-box-holds-a-phantom",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:a5b0fc05ee4ca570a4411a18b2e9f3fad96a1606c3683f7876c265ee444a51a2",
+        "norm": 1,
+        "granted_hash": "sha256:a5b0fc05ee4ca570a4411a18b2e9f3fad96a1606c3683f7876c265ee444a51a2"
+      }
+    },
+    {
+      "id": "decision:0058-the-ask-is-declared-and-travels-beside-the-packet",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:a16758ec1c6bbb583212298ed0488c82b0f588eac26df1853f8cb2117f466603",
+        "norm": 1,
+        "granted_hash": "sha256:a16758ec1c6bbb583212298ed0488c82b0f588eac26df1853f8cb2117f466603"
+      }
+    },
+    {
+      "id": "decision:0059-an-out-of-scope-path-is-found-in-the-diff",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:c5c01fa449d415a57e49c119fd3ea0c2b69239579fffc2636c90a9a3506a5645",
+        "norm": 1,
+        "granted_hash": "sha256:c5c01fa449d415a57e49c119fd3ea0c2b69239579fffc2636c90a9a3506a5645"
+      }
+    },
+    {
+      "id": "decision:0060-a-repair-is-one-promise-a-person-named",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:1cc5e684ed25df0b11ddcfd962d82c75568dbce4ef532e46e2fdd16c1c2dcc50",
+        "norm": 1,
+        "granted_hash": "sha256:1cc5e684ed25df0b11ddcfd962d82c75568dbce4ef532e46e2fdd16c1c2dcc50"
+      }
+    },
+    {
+      "id": "decision:0061-a-packet-carries-every-instruments-measurement",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:6cb4665f4a0477f51a3fbe66926192d368dafcd268dc7f2cf415cb350ce036f4",
+        "norm": 1,
+        "granted_hash": "sha256:6cb4665f4a0477f51a3fbe66926192d368dafcd268dc7f2cf415cb350ce036f4"
+      }
+    },
+    {
+      "id": "decision:0062-a-fetch-writes-an-upstream-ref",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:e2469902db31e6a15bbea07266d65a9fa22369863a8f3d309bae392115bcd1d4",
+        "norm": 1,
+        "granted_hash": "sha256:e2469902db31e6a15bbea07266d65a9fa22369863a8f3d309bae392115bcd1d4"
+      }
+    },
+    {
+      "id": "decision:0063-an-act-names-the-world-it-was-performed-in",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:34745f294e5bb6b5a2b9b85f7e7f31db4b5b3786481fd0f869502c4f55b360e2",
+        "norm": 1,
+        "granted_hash": "sha256:34745f294e5bb6b5a2b9b85f7e7f31db4b5b3786481fd0f869502c4f55b360e2"
+      }
+    },
+    {
+      "id": "decision:0064-a-losing-writer-waits-and-losing-is-not-an-error",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:48bd94411598892b7620a38014a576b36097f15b7d9bde3ebb1a27ec68da7ccd",
+        "norm": 1,
+        "granted_hash": "sha256:48bd94411598892b7620a38014a576b36097f15b7d9bde3ebb1a27ec68da7ccd"
+      }
+    },
+    {
+      "id": "decision:0065-a-run-says-what-it-is-doing",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:60efd0aff452f9ff5cddfa7ffb4f40b700374b0b36ea1bd956fa643634147459",
+        "norm": 1,
+        "granted_hash": "sha256:60efd0aff452f9ff5cddfa7ffb4f40b700374b0b36ea1bd956fa643634147459"
+      }
+    },
+    {
+      "id": "decision:0066-a-table-is-measured-and-the-contract-is-json",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:3b21d8861ce7ec5b5a9ee0247878357a640b6cdf44c351cbebcc959d35484b52",
+        "norm": 1,
+        "granted_hash": "sha256:3b21d8861ce7ec5b5a9ee0247878357a640b6cdf44c351cbebcc959d35484b52"
+      }
+    },
+    {
+      "id": "decision:0067-a-repair-anchors-what-it-produced",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:686fc2095e3bcf4eeca0b0ff271cd1bb5454fe95ee2ce0633adf5d8bb71a8901",
+        "norm": 1,
+        "granted_hash": "sha256:686fc2095e3bcf4eeca0b0ff271cd1bb5454fe95ee2ce0633adf5d8bb71a8901"
+      }
+    },
+    {
+      "id": "decision:0068-an-anchor-is-a-base-and-a-change",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:3f9301774e5d0bc25976e235fb8b1094324da9d88cda55f83a44980c2f0a7fd2",
+        "norm": 1,
+        "granted_hash": "sha256:3f9301774e5d0bc25976e235fb8b1094324da9d88cda55f83a44980c2f0a7fd2"
+      }
+    },
+    {
+      "id": "decision:0069-an-artifact-is-scaffolded-from-its-schema",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:532d6d8dbf1b31f3a6849b81af34a5e2459586f648e0ccaff5622abc1cf63a11",
+        "norm": 1,
+        "granted_hash": "sha256:532d6d8dbf1b31f3a6849b81af34a5e2459586f648e0ccaff5622abc1cf63a11"
+      }
+    },
+    {
+      "id": "decision:0071-a-listing-verb-narrows",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:bd5596c088328dabfa1351a27023f1e490816ea9ce6753389792249ead2e9aa8",
+        "norm": 1,
+        "granted_hash": "sha256:bd5596c088328dabfa1351a27023f1e490816ea9ce6753389792249ead2e9aa8"
+      }
+    },
+    {
+      "id": "decision:0072-a-runtime-version-constraint-is-a-review-record",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:105cd762afe81ef1e6a460c738d915b879c409ad3fe9288b3222458a142429ba",
+        "norm": 1,
+        "granted_hash": "sha256:105cd762afe81ef1e6a460c738d915b879c409ad3fe9288b3222458a142429ba"
+      }
+    },
+    {
+      "id": "decision:0073-the-modality-ladder",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:8108fc7cc450eca2c3ceeba6d2d9a8ff5c49033de6ebe319a58852939bd5cc8d",
+        "norm": 1,
+        "granted_hash": "sha256:8108fc7cc450eca2c3ceeba6d2d9a8ff5c49033de6ebe319a58852939bd5cc8d"
+      }
+    },
+    {
+      "id": "decision:0074-the-act-is-retire",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:645ec6457c8d472873066099564a63bf1a07ef1df03e5e35f33c00205963aa02",
+        "norm": 1,
+        "granted_hash": "sha256:645ec6457c8d472873066099564a63bf1a07ef1df03e5e35f33c00205963aa02"
+      }
+    },
+    {
+      "id": "decision:0075-the-push-warns-that-the-ledger-is-unpublished",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:aec101347501a00fbe2f478b967cdb0a51cd05a57ef1542453145f83afc91fdd",
+        "norm": 1,
+        "granted_hash": "sha256:aec101347501a00fbe2f478b967cdb0a51cd05a57ef1542453145f83afc91fdd"
+      }
+    },
+    {
+      "id": "decision:0076-status-shows-what-needs-attention",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:b142bc1334b07489ac55072ce80e7411e79a882dda1f2b7652ed97f78078794e",
+        "norm": 1,
+        "granted_hash": "sha256:b142bc1334b07489ac55072ce80e7411e79a882dda1f2b7652ed97f78078794e"
+      }
+    },
+    {
+      "id": "decision:0077-the-receipt-says-what-answered-and-what-it-consumed",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:f405267ff645e3cba9c0f97c38d39d9159100d154307ecef8ea053788b6fa703",
+        "norm": 1,
+        "granted_hash": "sha256:f405267ff645e3cba9c0f97c38d39d9159100d154307ecef8ea053788b6fa703"
+      }
+    },
+    {
+      "id": "decision:0078-the-derived-checklist-is-closed-and-the-argument-is-not",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:c74f902a072910420164d8e6140a8b98b669dcb9f555da5701d9cd51a412c172",
+        "norm": 1,
+        "granted_hash": "sha256:c74f902a072910420164d8e6140a8b98b669dcb9f555da5701d9cd51a412c172"
+      }
+    },
+    {
+      "id": "decision:0079-a-repair-is-an-episode-that-reworks-itself",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:400327d372f37c5efe2ed3f2f42d10b8da0f9d848805c68b654630309f07cec0",
+        "norm": 1,
+        "granted_hash": "sha256:400327d372f37c5efe2ed3f2f42d10b8da0f9d848805c68b654630309f07cec0"
+      }
+    },
+    {
+      "id": "decision:0080-a-box-folds-its-own-lineage",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:7bc5b71d44c29f8b9927c13aac86d89032b91bbba55fece24eb296c6e95f9eff",
+        "norm": 1,
+        "granted_hash": "sha256:7bc5b71d44c29f8b9927c13aac86d89032b91bbba55fece24eb296c6e95f9eff"
+      }
+    },
+    {
+      "id": "decision:0081-the-adversarial-pass-argues-in-a-box-it-cannot-write",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:09d80c171fffaa0393f2f4f4565f5f030660fa29234009e5e8345d9ceeb2dbb0",
+        "norm": 1,
+        "granted_hash": "sha256:09d80c171fffaa0393f2f4f4565f5f030660fa29234009e5e8345d9ceeb2dbb0"
+      }
+    },
+    {
+      "id": "decision:0083-a-desire-is-a-corpus-entity-and-its-state-is-derived",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:db28c143748db5e9c1711063c50439428badcf107419ae52aa2a4ea018357cde",
+        "norm": 1,
+        "granted_hash": "sha256:db28c143748db5e9c1711063c50439428badcf107419ae52aa2a4ea018357cde"
+      }
+    },
+    {
+      "id": "decision:0084-a-runtimes-output-is-read-whole-and-a-torn-item-is-kept",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:ca8e677dd9b9db11b9314da4fbbad7c58ec851e36e5eac9ac2240c10acda2ef3",
+        "norm": 1,
+        "granted_hash": "sha256:ca8e677dd9b9db11b9314da4fbbad7c58ec851e36e5eac9ac2240c10acda2ef3"
+      }
+    },
+    {
+      "id": "decision:0085-a-failed-repair-explains-itself-from-its-receipt",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:3e3dbbd0ae0bd83e8496bf8fd5628cb1fbb31a458c4d5b2944d5532a6e7ab762",
+        "norm": 1,
+        "granted_hash": "sha256:3e3dbbd0ae0bd83e8496bf8fd5628cb1fbb31a458c4d5b2944d5532a6e7ab762"
+      }
+    },
+    {
+      "id": "decision:0086-the-pass-rules-and-a-rejected-repair-is-reworked",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:90aedfa9ce652d3a85c6b96945678f68adaccca76212f923f46b384b540b4289",
+        "norm": 1,
+        "granted_hash": "sha256:90aedfa9ce652d3a85c6b96945678f68adaccca76212f923f46b384b540b4289"
+      }
+    },
+    {
+      "id": "decision:0087-a-receipt-is-journaled-and-sealed-into-the-ledger",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:71bc79fa9b8a746ab8263fda17c78a1d965e0d281e6de5911dff3d921bd4903e",
+        "norm": 1,
+        "granted_hash": "sha256:71bc79fa9b8a746ab8263fda17c78a1d965e0d281e6de5911dff3d921bd4903e"
+      }
+    },
+    {
+      "id": "decision:0088-a-tick-forecasts-an-opening-and-a-proposals-hold-may-bind",
+      "state": "unratified",
+      "standing": {
+        "reason": "never",
+        "hash": "sha256:41f28ef0287c9b80d26ae310a6de070857b91c584f5ed9ab2bc7ef2dec142a40",
+        "norm": 1,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "decision:0089-session-records-live-on-their-own-ref",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:187ea65a5c75c1f8291a211dfa1b4985da9f3b3288b192c3e18b8cc5908ed4e9",
+        "norm": 1,
+        "granted_hash": "sha256:187ea65a5c75c1f8291a211dfa1b4985da9f3b3288b192c3e18b8cc5908ed4e9"
+      }
+    },
+    {
+      "id": "decision:0090-running-out-of-capacity-is-not-a-result-and-a-regression-is-not-anchored",
+      "state": "unratified",
+      "standing": {
+        "reason": "never",
+        "hash": "sha256:79328fcd49a9d657249235944c2b8b5e0b4f8ba042659312c25af70ee7c5c176",
+        "norm": 1,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "decision:0091-a-test-a-predicate-names-is-part-of-its-instrument",
+      "state": "unratified",
+      "standing": {
+        "reason": "never",
+        "hash": "sha256:38bfa033056f69eb5166fa597e1cc3a38c14fdbf18e94ad8c3ef2946867bdd13",
+        "norm": 1,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "decision:0092-kept-packs-what-it-writes",
+      "state": "unratified",
+      "standing": {
+        "reason": "never",
+        "hash": "sha256:41e1ec36222fa8b14cd93d00d7d5366cefe5ecec4846ca2479970d70ce9f59dc",
+        "norm": 1,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "decision:0093-the-repairers-model-is-selected-as-the-assessors-is",
+      "state": "unratified",
+      "standing": {
+        "reason": "never",
+        "hash": "sha256:bea1990e9ce473a3541ce1639b1a1f866ca1eb8ceed11bbe53fa7ad6cab940ce",
+        "norm": 1,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "decision:0094-a-rework-answers-every-finding-and-a-finding-names-what-was-lost",
+      "state": "unratified",
+      "standing": {
+        "reason": "never",
+        "hash": "sha256:36371485c3914c09d25adae9310b125646f8774e39b34f26239c8f44b2ca7ad4",
+        "norm": 1,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "decision:0095-a-pass-is-not-spent-on-an-attempt-already-escalated",
+      "state": "unratified",
+      "standing": {
+        "reason": "never",
+        "hash": "sha256:8e998bb34520bba3737fa3c2738665f2806d870dd491c3c155b7fda01021e74e",
+        "norm": 1,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "decision:0096-a-pass-may-rule-the-fix-out-of-reach-and-the-episode-stops",
+      "state": "unratified",
+      "standing": {
+        "reason": "never",
+        "hash": "sha256:a0ce38322df5174a737424bf9523ab7868f774883ad6ce20fff3fdb2bfac7ee5",
+        "norm": 1,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "decision:0097-receipts-on-the-sessions-ref-fan-out-by-a-hash-of-the-thread-id",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:23cf067c214890387357ba391dd3bae67143354c36ab10a802876e96098425c0",
+        "norm": 1,
+        "granted_hash": "sha256:23cf067c214890387357ba391dd3bae67143354c36ab10a802876e96098425c0"
+      }
+    },
+    {
+      "id": "desire:a-clause-reports-a-reading-that-failed-instead-of-leaving-it-out",
+      "state": "unratified",
+      "standing": {
+        "reason": "unbinding",
+        "hash": "",
+        "norm": 0,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "desire:a-promise-is-read-for-whether-it-can-be-kept-before-a-repair",
+      "state": "unratified",
+      "standing": {
+        "reason": "unbinding",
+        "hash": "",
+        "norm": 0,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "desire:a-thread-receipt-costs-the-ledger-about-what-it-holds",
+      "state": "unratified",
+      "standing": {
+        "reason": "unbinding",
+        "hash": "",
+        "norm": 0,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "desire:a-tick-says-when-a-promise-it-measured-has-lost-its-standing",
+      "state": "unratified",
+      "standing": {
+        "reason": "unbinding",
+        "hash": "",
+        "norm": 0,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "desire:one-promise-can-bound-its-gather-without-moving-every-other",
+      "state": "unratified",
+      "standing": {
+        "reason": "unbinding",
+        "hash": "",
+        "norm": 0,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "desire:repair-and-tick-output-tell-the-operator-what-to-do-next",
+      "state": "unratified",
+      "standing": {
+        "reason": "unbinding",
+        "hash": "",
+        "norm": 0,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "desire:shape-trial-explains-each-clause-instead-of-dumping-instruments",
+      "state": "unratified",
+      "standing": {
+        "reason": "unbinding",
+        "hash": "",
+        "norm": 0,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "desire:the-predicate-evaluator-answers-for-each-clause-of-a-hold-when",
+      "state": "unratified",
+      "standing": {
+        "reason": "unbinding",
+        "hash": "",
+        "norm": 0,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "document:model",
+      "state": "unratified",
+      "standing": {
+        "reason": "unbinding",
+        "hash": "",
+        "norm": 0,
+        "granted_hash": ""
+      }
+    },
+    {
+      "id": "policy:a-failed-gather-is-unknown",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:db5f2eebdbe34107424bd1b3a7dce9ef6a4bfa1e96d4ea8341a004ee14e32cf5",
+        "norm": 1,
+        "granted_hash": "sha256:db5f2eebdbe34107424bd1b3a7dce9ef6a4bfa1e96d4ea8341a004ee14e32cf5"
+      }
+    },
+    {
+      "id": "policy:a-gatherer-never-repairs",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:2636483f4b212b1110dcde760711b76bbdc37aae75f0790090ea64f39a5ecc97",
+        "norm": 1,
+        "granted_hash": "sha256:2636483f4b212b1110dcde760711b76bbdc37aae75f0790090ea64f39a5ecc97"
+      }
+    },
+    {
+      "id": "policy:a-tick-that-does-nothing-records-why",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:611c88002fdfd779aa23ee5744622524b504cedb81db0010693b8b6773a928dc",
+        "norm": 1,
+        "granted_hash": "sha256:611c88002fdfd779aa23ee5744622524b504cedb81db0010693b8b6773a928dc"
+      }
+    },
+    {
+      "id": "policy:durability-follows-reproducibility",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:bd4b7b55f42a4368af77de1fa869aae6c1d8a7767437c6a7d81120e05d68e03a",
+        "norm": 1,
+        "granted_hash": "sha256:bd4b7b55f42a4368af77de1fa869aae6c1d8a7767437c6a7d81120e05d68e03a"
+      }
+    },
+    {
+      "id": "policy:everything-tracked-in-git-merges-without-a-human",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:dfef1af05f96999658e0627b116e110373b5d8455ab79c1507658799d6867f35",
+        "norm": 1,
+        "granted_hash": "sha256:dfef1af05f96999658e0627b116e110373b5d8455ab79c1507658799d6867f35"
+      }
+    },
+    {
+      "id": "policy:nothing-kept-writes-rewrites-what-a-person-wrote",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:870c4f8c79a47ada022881047eebbe115099ae7aff55fda923eb6f31225245ad",
+        "norm": 1,
+        "granted_hash": "sha256:870c4f8c79a47ada022881047eebbe115099ae7aff55fda923eb6f31225245ad"
+      }
+    },
+    {
+      "id": "policy:out-of-scope-paths-are-never-landed",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:52338e45eff25bcf8746100696d8a8b96c1e5a31d3ad45baeee7c0262687ab0d",
+        "norm": 1,
+        "granted_hash": "sha256:52338e45eff25bcf8746100696d8a8b96c1e5a31d3ad45baeee7c0262687ab0d"
+      }
+    },
+    {
+      "id": "policy:record-only-what-has-already-happened",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:98375588f0d795e6a994dd373dab4f13f8cbf58f0124e27b1936b0e64aa6297b",
+        "norm": 1,
+        "granted_hash": "sha256:98375588f0d795e6a994dd373dab4f13f8cbf58f0124e27b1936b0e64aa6297b"
+      }
+    },
+    {
+      "id": "policy:standing-and-truth-are-never-in-an-artifact-file",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:e44c4c0ec2f5ac2664e4f2d6b5f45391ecd89007d53016016a2aaf9b63dfd205",
+        "norm": 1,
+        "granted_hash": "sha256:e44c4c0ec2f5ac2664e4f2d6b5f45391ecd89007d53016016a2aaf9b63dfd205"
+      }
+    },
+    {
+      "id": "policy:standing-is-created-only-by-ratification",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:5cdc30a616d4a32a77b4b06374c583c2772f3861d11fa814825876310fd2dcd6",
+        "norm": 1,
+        "granted_hash": "sha256:5cdc30a616d4a32a77b4b06374c583c2772f3861d11fa814825876310fd2dcd6"
+      }
+    },
+    {
+      "id": "policy:the-agents-report-is-never-an-input-to-the-verdict",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:574e7ccbba71971aab88fb06c0888c3e03ce83741d0a11dd0de478c2df004a84",
+        "norm": 1,
+        "granted_hash": "sha256:574e7ccbba71971aab88fb06c0888c3e03ce83741d0a11dd0de478c2df004a84"
+      }
+    },
+    {
+      "id": "policy:the-box-is-not-the-jail",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:92e1c75c82258b770d34ba3e62bd7ef659aff692215b42001c2bd376e5f7b5e6",
+        "norm": 1,
+        "granted_hash": "sha256:92e1c75c82258b770d34ba3e62bd7ef659aff692215b42001c2bd376e5f7b5e6"
+      }
+    },
+    {
+      "id": "policy:the-pipeline-is-never-in-a-packet",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:43519ef686e3d368bc2d6bb696fb4bad894c1a0bc862678cf1c307f0f0b9a7f0",
+        "norm": 1,
+        "granted_hash": "sha256:43519ef686e3d368bc2d6bb696fb4bad894c1a0bc862678cf1c307f0f0b9a7f0"
+      }
+    },
+    {
+      "id": "promise:a-receipt-costs-the-ledger-about-what-it-holds",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:efa0c587e1f704f9c42b22cf9df00867fb60edc71d82770118480e0136d1e7fc",
+        "norm": 1,
+        "granted_hash": "sha256:efa0c587e1f704f9c42b22cf9df00867fb60edc71d82770118480e0136d1e7fc"
+      }
+    },
+    {
+      "id": "promise:a-receipt-write-does-not-grow-with-the-threads-beside-it",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:845a882d09ab11b8bcbdbdb79b0525b5e8fea8ad6448d6a9878a7fec48f7ce8c",
+        "norm": 1,
+        "granted_hash": "sha256:845a882d09ab11b8bcbdbdb79b0525b5e8fea8ad6448d6a9878a7fec48f7ce8c"
+      }
+    },
+    {
+      "id": "promise:core-packages-are-tested",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:03c3f9e12bd8b01a83f6f10c7428e94068ee71412552058fdb53af9b033f9276",
+        "norm": 1,
+        "granted_hash": "sha256:03c3f9e12bd8b01a83f6f10c7428e94068ee71412552058fdb53af9b033f9276"
+      }
+    },
+    {
+      "id": "promise:dependencies-are-all-recorded",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:35809b750b27e0e333e7585d82c58d9f157993e00a4058ea5456b4d8310492ba",
+        "norm": 1,
+        "granted_hash": "sha256:35809b750b27e0e333e7585d82c58d9f157993e00a4058ea5456b4d8310492ba"
+      }
+    },
+    {
+      "id": "promise:doctor-reports-a-box-left-behind",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:615b8df85f680db881dc5413896c5adf8b91bd01d8c870bb9e7c568a68f6171f",
+        "norm": 1,
+        "granted_hash": "sha256:615b8df85f680db881dc5413896c5adf8b91bd01d8c870bb9e7c568a68f6171f"
+      }
+    },
+    {
+      "id": "promise:each-clause-of-a-predicate-answers-on-its-own",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:f4bf1cd920cfee5de4dde742f2bfa60db598fe7355495f51f72985cc6025990a",
+        "norm": 1,
+        "granted_hash": "sha256:f4bf1cd920cfee5de4dde742f2bfa60db598fe7355495f51f72985cc6025990a"
+      }
+    },
+    {
+      "id": "promise:every-citation-in-the-corpus-resolves",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:e417c38c0b1308512bc544af2d4d9e210dd2d79f9e464dfdfb7c4f2405c3c119",
+        "norm": 1,
+        "granted_hash": "sha256:e417c38c0b1308512bc544af2d4d9e210dd2d79f9e464dfdfb7c4f2405c3c119"
+      }
+    },
+    {
+      "id": "promise:gatherers-do-not-write",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:8c710407c71ab72ed556f4655d16ae2eb3c3559022a04c5941f3fe21f10ae5c0",
+        "norm": 1,
+        "granted_hash": "sha256:8c710407c71ab72ed556f4655d16ae2eb3c3559022a04c5941f3fe21f10ae5c0"
+      }
+    },
+    {
+      "id": "promise:standing-is-minted-in-one-place",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:81bf23e6de426de76ac693126a3d8ecedd174e2e8a78c441baeb3ac0e50e878f",
+        "norm": 1,
+        "granted_hash": "sha256:81bf23e6de426de76ac693126a3d8ecedd174e2e8a78c441baeb3ac0e50e878f"
+      }
+    },
+    {
+      "id": "promise:the-confinement-suite-passes",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:db9e6fa005bc5805e1a2c5a962e69ad2d659dca2ba2f86cecc715952515245ea",
+        "norm": 1,
+        "granted_hash": "sha256:db9e6fa005bc5805e1a2c5a962e69ad2d659dca2ba2f86cecc715952515245ea"
+      }
+    },
+    {
+      "id": "promise:the-core-carries-no-domain-vocabulary",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:222dcb40e6da6f85a437b3141a7dcd97fed6f454469ba031bf750c01f575f13e",
+        "norm": 1,
+        "granted_hash": "sha256:222dcb40e6da6f85a437b3141a7dcd97fed6f454469ba031bf750c01f575f13e"
+      }
+    },
+    {
+      "id": "promise:the-corpus-cannot-write-standing-or-truth",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:8fc709879f26cd5d78d9b6fe3c146422cf87d62bd46b8d1e8e019cf9e8328121",
+        "norm": 1,
+        "granted_hash": "sha256:8fc709879f26cd5d78d9b6fe3c146422cf87d62bd46b8d1e8e019cf9e8328121"
+      }
+    },
+    {
+      "id": "promise:the-pipeline-cannot-reach-a-packet",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:460405b6a29c62ced014522f4ec80e89477dba50cc890bb886fa5db1f6989e7e",
+        "norm": 1,
+        "granted_hash": "sha256:460405b6a29c62ced014522f4ec80e89477dba50cc890bb886fa5db1f6989e7e"
+      }
+    },
+    {
+      "id": "promise:the-readme-names-every-verb",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:947db7d4ea525e663cf7532a3ce9ac56c4272422df27e9f1421b70ce6ae75b0f",
+        "norm": 1,
+        "granted_hash": "sha256:947db7d4ea525e663cf7532a3ce9ac56c4272422df27e9f1421b70ce6ae75b0f"
+      }
+    },
+    {
+      "id": "promise:the-tree-vets-clean",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:fd06bf73ff0e5f3a23b78ddc164bda849aa0b0d328ca2b06a5faf6a0092b0b87",
+        "norm": 1,
+        "granted_hash": "sha256:fd06bf73ff0e5f3a23b78ddc164bda849aa0b0d328ca2b06a5faf6a0092b0b87"
+      }
+    },
+    {
+      "id": "promise:the-verdict-does-not-read-the-agent",
+      "state": "ratified",
+      "standing": {
+        "reason": "",
+        "hash": "sha256:47f623eba2e6f0c28cd46e75fc29a92cf373e1fb2195fc67829d3a1b28489d60",
+        "norm": 1,
+        "granted_hash": "sha256:47f623eba2e6f0c28cd46e75fc29a92cf373e1fb2195fc67829d3a1b28489d60"
+      }
+    }
+  ]
+}
